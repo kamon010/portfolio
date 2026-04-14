@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title data-i18n="pageTitle">Adisak — Web Designer & Photographer</title>
+    <meta
+      name="description"
+      content="Personal portfolio for a web designer and photographer based in Thailand. Clean layered hero inspired by editorial portfolio layouts."
+      data-i18n="pageDescription"
+      data-i18n-attr="content" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="site-preloader" aria-hidden="true">
+      <div class="site-preloader__brand">
+        <img
+          src="assets/images/logo.png"
+          alt="Adisak logo"
+          class="site-preloader__logo"
+          data-i18n="preloaderLogoAlt"
+          data-i18n-attr="alt" />
+      </div>
+    </div>
+
+    <div class="site-transition" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="shell shell--wide site-header__inner">
+        <a
+          class="brand-mark"
+          href="#home"
+          aria-label="Go to homepage"
+          data-i18n="brandAriaLabel"
+          data-i18n-attr="aria-label">
+          <img
+            src="assets/images/logo.png"
+            alt="Adisak Aiamthongkum logo"
+            class="brand-mark__image"
+            data-i18n="brandLogoAlt"
+            data-i18n-attr="alt" />
+        </a>
+
+        <nav
+          class="desktop-nav"
+          aria-label="Primary"
+          data-i18n="primaryNavLabel"
+          data-i18n-attr="aria-label">
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#skills" data-i18n="navSkills">Skills</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#resume" data-i18n="navResume">Resume</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+
+          <div class="lang-switcher" aria-label="Language switcher">
+            <button
+              type="button"
+              class="lang-switcher__button"
+              data-lang="th"
+              aria-label="เปลี่ยนภาษาเป็นไทย">
+              TH
+            </button>
+
+            <button
+              type="button"
+              class="lang-switcher__button"
+              data-lang="en"
+              aria-label="Switch language to English">
+              EN
+            </button>
+          </div>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation"
+          data-i18n="menuToggleLabel"
+          data-i18n-attr="aria-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu">
+        <div class="shell mobile-menu__inner">
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#skills" data-i18n="navSkills">Skills</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#resume" data-i18n="navResume">Resume</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+
+          <div
+            class="lang-switcher lang-switcher--mobile"
+            aria-label="Language switcher">
+            <button
+              type="button"
+              class="lang-switcher__button"
+              data-lang="en"
+              aria-label="Switch language to English">
+              EN
+            </button>
+            <button
+              type="button"
+              class="lang-switcher__button"
+              data-lang="th"
+              aria-label="เปลี่ยนภาษาเป็นไทย">
+              TH
+            </button>
+          </div>
+
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=adisak.tyght@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mobile-menu__mail">
+            adisak.tyght@gmail.com
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero__stage">
+          <div class="hero__backdrop" aria-hidden="true"></div>
+          <div class="hero__grain" aria-hidden="true"></div>
+
+          <div class="shell shell--wide hero__layout">
+            <div class="hero-copy">
+              <p class="hero-copy__eyebrow" data-i18n="heroIntro">
+                👋, my name is Adisak Aiamthongkum (tyght) <br />
+                &nbsp;&nbsp;&nbsp;&nbsp;I am an Information Technology student
+                currently looking for an internship.
+              </p>
+
+              <div
+                class="hero-copy__headline-wrap hero-copy__headline-wrap--highlight"
+                data-hover-target="projects">
+                <p class="hero-copy__outline" data-i18n="heroRole1">
+                  Webdesigner
+                </p>
+                <a
+                  class="hero-copy__headline hero-copy__headline--highlight"
+                  href="#projects"
+                  data-i18n="heroRole1">
+                  Webdesigner
+                </a>
+              </div>
+
+              <div class="hero-copy__headline-wrap" data-hover-target="gallery">
+                <p class="hero-copy__outline" data-i18n="heroRole2">
+                  &amp; Photographer
+                </p>
+                <a
+                  class="hero-copy__headline hero-copy__headline--light"
+                  href="#gallery"
+                  data-i18n="heroRole2">
+                  &amp; Photographer
+                </a>
+              </div>
+              <div class="hero-copy__footer">
+                <p class="hero-copy__location" data-i18n="heroLocation"></p>
+                <ul class="hero-copy__clients" aria-label="Skills">
+                  <li data-i18n="skill1">Programmer</li>
+                  <li data-i18n="skill2">Graphic Designer</li>
+                  <li data-i18n="skill3">Data Architect</li>
+                  <li data-i18n="skill4">IT Support</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <div class="hero-media__frame">
+                <img
+                  src="assets/images/portrait-placeholder.png"
+                  alt="Portrait of Adisak"
+                  class="hero-media__image"
+                  data-i18n="heroPortraitAlt"
+                  data-i18n-attr="alt" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <div class="shell shell--wide hero-actions__inner">
+            <a
+              class="button button--primary"
+              href="#projects"
+              data-i18n="ctaDesign">
+              See my creations
+            </a>
+            <a
+              class="button button--ghost"
+              href="#skills"
+              data-i18n="ctaPhotos">
+              Discover my photos
+            </a>
+            <a
+              class="button button--text"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=adisak.tyght@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer">
+              adisak.tyght@gmail.com
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" id="about">
+        <div class="shell">
+          <div class="about-layout">
+            <div class="about-copy">
+              <p class="section-heading__eyebrow" data-i18n="aboutEyebrow">
+                About
+              </p>
+              <h2 data-i18n="aboutTitle">Get to know me a little more</h2>
+              <p class="about-copy__lead" data-i18n="aboutLead">
+                I am an Information Technology student who is passionate about
+                web design, digital creativity, and solving practical problems
+                through technology.
+              </p>
+              <p data-i18n="aboutText1">
+                I enjoy creating work that combines clean design with useful
+                functionality. My interests include front-end development,
+                graphic design, IT support, and digital projects that help
+                people interact with information more easily.
+              </p>
+              <p data-i18n="aboutText2">
+                At the moment, I am looking for an internship opportunity where
+                I can apply my knowledge, gain real experience, and continue
+                improving my technical and creative skills.
+              </p>
+            </div>
+
+            <div class="about-panel">
+              <div class="about-panel__item">
+                <p class="about-panel__label" data-i18n="aboutInfo1Label">
+                  Name
+                </p>
+                <p class="about-panel__value" data-i18n="aboutInfo1Value">
+                  Adisak Aiamthongkum
+                </p>
+              </div>
+
+              <div class="about-panel__item">
+                <p class="about-panel__label" data-i18n="aboutInfo2Label">
+                  Field
+                </p>
+                <p class="about-panel__value" data-i18n="aboutInfo2Value">
+                  Information Technology Student
+                </p>
+              </div>
+
+              <div class="about-panel__item">
+                <p class="about-panel__label" data-i18n="aboutInfo3Label">
+                  Focus
+                </p>
+                <p class="about-panel__value" data-i18n="aboutInfo3Value">
+                  Web Design, Graphic Design, IT Support
+                </p>
+              </div>
+
+              <div class="about-panel__item">
+                <p class="about-panel__label" data-i18n="aboutInfo4Label">
+                  Location
+                </p>
+                <p class="about-panel__value" data-i18n="aboutInfo4Value">
+                  Phichit, Thailand
+                </p>
+              </div>
+
+              <div class="about-panel__item">
+                <p class="about-panel__label" data-i18n="aboutInfo5Label">
+                  hobby
+                </p>
+                <p class="about-panel__value" data-i18n="aboutInfo5Value">
+                  photograph
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section feature-section--alt" id="skills">
+        <div class="shell">
+          <div class="skills-heading-row">
+            <div class="section-heading">
+              <p class="section-heading__eyebrow" data-i18n="skillsEyebrow">
+                Skills
+              </p>
+              <h2 data-i18n="skillsTitle">
+                Technical skills and personal strengths
+              </h2>
+              <p data-i18n="skillsText">
+                A combination of practical technical ability and personal
+                qualities that support my growth in real working environments.
+              </p>
+            </div>
+
+            <div class="skills-switcher">
+              <button
+                type="button"
+                class="skills-switcher__button is-active"
+                data-skills-tab="technical"
+                data-i18n="skillsTabTechnical">
+                Technical Skills
+              </button>
+              <button
+                type="button"
+                class="skills-switcher__button"
+                data-skills-tab="personal"
+                data-i18n="skillsTabPersonal">
+                Personal Skills
+              </button>
+            </div>
+          </div>
+
+          <div class="skills-slider" data-skills-slider="technical">
+            <div class="skills-slider__viewport">
+              <div class="skills-slider__track">
+                <div class="skills-slide">
+                  <div class="skills-grid">
+                    <article class="skill-card">
+                      <span class="skill-card__index">01</span>
+                      <h3 data-i18n="skillsCard1Title">Web Development</h3>
+                      <p data-i18n="skillsCard1Text">
+                        Building responsive websites with clean structure and a
+                        focus on user experience.
+                      </p>
+                      <ul class="skill-tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Design</li>
+                      </ul>
+                    </article>
+
+                    <article class="skill-card">
+                      <span class="skill-card__index">02</span>
+                      <h3 data-i18n="skillsCard2Title">Graphic Design</h3>
+                      <p data-i18n="skillsCard2Text">
+                        Creating visuals for digital content, presentation work,
+                        and interface support materials.
+                      </p>
+                      <ul class="skill-tags">
+                        <li>Photoshop</li>
+                        <li>Illustrator</li>
+                        <li>Layout Design</li>
+                        <li>Visual Composition</li>
+                      </ul>
+                    </article>
+
+                    <article class="skill-card">
+                      <span class="skill-card__index">03</span>
+                      <h3 data-i18n="skillsCard3Title">IT Support</h3>
+                      <p data-i18n="skillsCard3Text">
+                        Basic troubleshooting, software setup, and technical
+                        support for common systems and devices.
+                      </p>
+                      <ul class="skill-tags">
+                        <li>System Setup</li>
+                        <li>Troubleshooting</li>
+                        <li>Software Support</li>
+                        <li>Basic Networking</li>
+                      </ul>
+                    </article>
+
+                    <article class="skill-card">
+                      <span class="skill-card__index">04</span>
+                      <h3 data-i18n="skillsCard4Title">
+                        Data &amp; Information
+                      </h3>
+                      <p data-i18n="skillsCard4Text">
+                        Working with structured information and understanding
+                        how data can be organized clearly and usefully.
+                      </p>
+                      <ul class="skill-tags">
+                        <li>Excel</li>
+                        <li>Database Basics</li>
+                        <li>Data Organization</li>
+                        <li>Information Structure</li>
+                      </ul>
+                    </article>
+                  </div>
+                </div>
+
+                <div class="skills-slide">
+                  <div class="skills-grid">
+                    <article class="skill-card">
+                      <span class="skill-card__index">01</span>
+                      <h3 data-i18n="softCard1Title">Fast Learner</h3>
+                      <p data-i18n="softCard1Text">
+                        Open to learning new tools, ideas, and workflows to
+                        improve continuously.
+                      </p>
+                    </article>
+
+                    <article class="skill-card">
+                      <span class="skill-card__index">02</span>
+                      <h3 data-i18n="softCard2Title">Teamwork</h3>
+                      <p data-i18n="softCard2Text">
+                        Able to collaborate with others, communicate clearly,
+                        and work toward shared goals.
+                      </p>
+                    </article>
+
+                    <article class="skill-card">
+                      <span class="skill-card__index">03</span>
+                      <h3 data-i18n="softCard3Title">Responsibility</h3>
+                      <p data-i18n="softCard3Text">
+                        Careful with assigned tasks and committed to delivering
+                        work as well as possible.
+                      </p>
+                    </article>
+
+                    <article class="skill-card">
+                      <span class="skill-card__index">04</span>
+                      <h3 data-i18n="softCard4Title">Problem Solving</h3>
+                      <p data-i18n="softCard4Text">
+                        Ready to analyze issues, adapt, and find practical
+                        solutions in real situations.
+                      </p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" id="projects">
+        <div class="shell">
+          <div class="section-heading">
+            <p class="section-heading__eyebrow" data-i18n="projectsEyebrow">
+              Projects
+            </p>
+            <h2 data-i18n="projectsTitle">
+              Selected work and academic project
+            </h2>
+            <p data-i18n="projectsText">
+              A featured academic project that combines AI, NLP, and system
+              design into a practical Thai fake news detection workflow.
+            </p>
+          </div>
+
+          <div class="projects-showcase">
+            <div class="project-main">
+              <article class="project-feature">
+                <div class="project-feature__top">
+                  <span
+                    class="project-feature__badge"
+                    data-i18n="project1Badge">
+                    Featured Project
+                  </span>
+                  <span class="project-feature__year">2025</span>
+                </div>
+
+                <h3 data-i18n="project1Title">Fake News Detector App</h3>
+
+                <p class="project-feature__lead" data-i18n="project1Lead">
+                  A Thai fact-checking application designed to evaluate claims
+                  using retrieval, evidence comparison, and logical inference.
+                </p>
+
+                <p data-i18n="project1Text">
+                  The system was developed with a Retrieval-Augmented Generation
+                  (RAG) workflow, combining semantic retrieval with an NLI-based
+                  reasoning layer to support transparent fact-checking.
+                </p>
+
+                <ul class="project-stats">
+                  <li>
+                    <strong>94%</strong>
+                    <span data-i18n="projectStat1">Overall Accuracy</span>
+                  </li>
+                  <li>
+                    <strong>99%</strong>
+                    <span data-i18n="projectStat2">Fake News Recall</span>
+                  </li>
+                  <li>
+                    <strong>0%</strong>
+                    <span data-i18n="projectStat3">Error Rate</span>
+                  </li>
+                </ul>
+
+                <div class="project-stack">
+                  <span>FastAPI</span>
+                  <span>Ollama</span>
+                  <span>Qwen 2.5</span>
+                  <span>FAISS</span>
+                  <span>Multilingual E5</span>
+                  <span>RAG</span>
+                  <span>SSE</span>
+                  <span>Capacitor</span>
+                </div>
+              </article>
+
+              <div class="projects-actions">
+                <a
+                  class="projects-actions__link"
+                  href="assets/docs/fake-news-detector-report.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-no-transition
+                  data-i18n="projectDownloadReport">
+                  Download Report
+                </a>
+
+                <p
+                  class="projects-actions__note"
+                  data-i18n="projectDownloadNote">
+                  ดาวน์โหลดเล่มรายงานฉบับเต็มเพื่อดูรายละเอียดระบบ
+                  และกระบวนการทำงาน
+                </p>
+              </div>
+            </div>
+
+            <div class="project-side">
+              <article class="project-note">
+                <p class="project-note__label" data-i18n="projectNote1Label">
+                  Workflow
+                </p>
+                <h4 data-i18n="projectNote1Title">
+                  Database first, web fallback
+                </h4>
+                <p data-i18n="projectNote1Text">
+                  The system checks the internal vector database first and only
+                  falls back to web search when needed.
+                </p>
+              </article>
+
+              <article class="project-note">
+                <p class="project-note__label" data-i18n="projectNote2Label">
+                  Core AI
+                </p>
+                <h4 data-i18n="projectNote2Title">RAG + NLI reasoning</h4>
+                <p data-i18n="projectNote2Text">
+                  Retrieval is powered by multilingual embeddings and FAISS,
+                  while the reasoning layer uses a Qwen-based NLI engine.
+                </p>
+              </article>
+
+              <article class="project-note">
+                <p class="project-note__label" data-i18n="projectNote3Label">
+                  Interface
+                </p>
+                <h4 data-i18n="projectNote3Title">Web and hybrid-ready UI</h4>
+                <p data-i18n="projectNote3Text">
+                  The frontend was designed as a lightweight web interface and
+                  can be wrapped for mobile deployment.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section2 feature-section--alt" id="projects-more">
+        <div class="shell">
+          <div class="projects-secondary">
+            <article class="project-secondary">
+              <div class="project-secondary__top">
+                <span
+                  class="project-secondary__badge"
+                  data-i18n="project2Badge">
+                  Web Project
+                </span>
+                <span class="project-secondary__year">2025</span>
+              </div>
+
+              <h3 data-i18n="project2Title">TraWorlding</h3>
+
+              <div class="project-preview-slider">
+                <div class="project-preview-slider__viewport">
+                  <div class="project-preview-slider__track">
+                    <figure class="project-preview-card">
+                      <img
+                        src="assets/images/projects/traworlding-01.png"
+                        alt="TraWorlding homepage preview" />
+                    </figure>
+
+                    <figure class="project-preview-card">
+                      <img
+                        src="assets/images/projects/traworlding-02.png"
+                        alt="TraWorlding destination page preview" />
+                    </figure>
+
+                    <figure class="project-preview-card">
+                      <img
+                        src="assets/images/projects/traworlding-03.png"
+                        alt="TraWorlding travel map preview" />
+                    </figure>
+
+                    <figure class="project-preview-card">
+                      <img
+                        src="assets/images/projects/traworlding-04.png"
+                        alt="TraWorlding community page preview" />
+                    </figure>
+                  </div>
+                </div>
+              </div>
+
+              <p class="project-secondary__lead" data-i18n="project2Lead">
+                A travel-themed website designed to present destinations,
+                community content, and travel inspiration in a visually engaging
+                way.
+              </p>
+
+              <p data-i18n="project2Text">
+                The website includes sections such as destinations, community,
+                travel gear, and location-based exploration, with content
+                focused on travel spots in Thailand.
+              </p>
+
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+                <span>Travel Website</span>
+              </div>
+
+              <div class="project-secondary__actions">
+                <a
+                  class="projects-actions__link"
+                  href="https://kamon010.github.io/traworlding-web/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="project2Visit">
+                  Visit Website
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-banner" id="gallery">
+        <div class="gallery-banner__media">
+          <img
+            src="assets/images/showcase/gallery-banner.png"
+            alt="Street photography gallery banner"
+            class="gallery-banner__image" />
+        </div>
+
+        <div class="gallery-banner__overlay"></div>
+
+        <h2 class="gallery-banner__title" data-i18n="galleryBannerTitle">
+          My Gallery
+        </h2>
+      </section>
+
+      <section class="feature-section showcase-section" id="showcase">
+        <div class="shell shell--wide">
+          <div class="showcase-layout">
+            <div class="showcase-copy">
+              <p class="section-heading__eyebrow" data-i18n="showcaseEyebrow">
+                Gallery
+              </p>
+
+              <h2 data-i18n="showcaseTitle">
+                Street photography and everyday urban moments
+              </h2>
+
+              <p data-i18n="showcaseText">
+                A small collection of street photographs that capture ordinary
+                places, atmosphere, light, and the character of everyday life
+                through my lens.
+              </p>
+
+              <a
+                class="showcase-button"
+                href="#contact"
+                data-i18n="showcaseButton">
+                View more work
+              </a>
+            </div>
+
+            <div class="showcase-gallery">
+              <div class="showcase-gallery__col showcase-gallery__col--left">
+                <figure class="showcase-card showcase-card--large">
+                  <img
+                    src="assets/images/showcase/showcase-01.png"
+                    alt="Modern interface showcase preview" />
+                </figure>
+
+                <figure class="showcase-card showcase-card--medium">
+                  <img
+                    src="assets/images/showcase/showcase-03.png"
+                    alt="Creative layout preview" />
+                </figure>
+              </div>
+
+              <div class="showcase-gallery__col showcase-gallery__col--right">
+                <figure class="showcase-card showcase-card--small">
+                  <img
+                    src="assets/images/showcase/showcase-02.png"
+                    alt="Editorial visual preview" />
+                </figure>
+
+                <figure class="showcase-card showcase-card--tall">
+                  <img
+                    src="assets/images/showcase/showcase-04.png"
+                    alt="Website composition preview" />
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" id="resume">
+        <div class="shell">
+          <div class="resume-layout">
+            <div class="resume-layout__top">
+              <div class="resume-layout__intro">
+                <p class="section-heading__eyebrow" data-i18n="resumeEyebrow">
+                  Resume
+                </p>
+                <h2 data-i18n="resumeTitle">
+                  Academic background and internship direction
+                </h2>
+                <p data-i18n="resumeText">
+                  A focused summary of my education, related academic
+                  preparation, and the type of internship opportunity I am
+                  currently seeking.
+                </p>
+              </div>
+
+              <div class="resume-layout__actions">
+                <a
+                  class="resume-download"
+                  href="assets/docs/resume_adisak.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-no-transition
+                  data-i18n="resumeDownload">
+                  Download Resume
+                </a>
+              </div>
+            </div>
+
+            <div class="resume-layout__bottom">
+              <article class="resume-card">
+                <p class="resume-card__label" data-i18n="resumeCard1Label">
+                  Education
+                </p>
+                <h3 data-i18n="resumeCard1Title">Information Technology</h3>
+                <p data-i18n="resumeCard1Text">
+                  Currently studying in the field of Information Technology with
+                  an interest in digital design, front-end development, and
+                  practical technology applications.
+                </p>
+              </article>
+
+              <article class="resume-card">
+                <p class="resume-card__label" data-i18n="resumeCard2Label">
+                  Relevant Coursework
+                </p>
+                <h3 data-i18n="resumeCard2Title">Academic preparation</h3>
+                <p data-i18n="resumeCard2Text">
+                  Coursework and self-learning related to website development,
+                  interface design, information systems, and digital tools that
+                  support practical project work.
+                </p>
+              </article>
+
+              <article class="resume-card">
+                <p class="resume-card__label" data-i18n="resumeCard3Label">
+                  Activities
+                </p>
+                <h3 data-i18n="resumeCard3Title">
+                  University projects and self-development
+                </h3>
+                <p data-i18n="resumeCard3Text">
+                  Built personal projects, developed portfolio work, and
+                  continuously improved both technical and creative skills
+                  through hands-on practice.
+                </p>
+              </article>
+
+              <article class="resume-card">
+                <p class="resume-card__label" data-i18n="resumeCard4Label">
+                  Internship Preference
+                </p>
+                <h3 data-i18n="resumeCard4Title">
+                  Internship opportunities I am looking for
+                </h3>
+                <p data-i18n="resumeCard4Text">
+                  Interested in internship roles related to web design,
+                  front-end development, digital media, graphic design, and
+                  general IT support.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="contact-section" id="contact">
+        <div class="shell shell--narrow contact-section__inner">
+          <p class="section-heading__eyebrow" data-i18n="contactEyebrow">
+            Contact
+          </p>
+
+          <h2 data-i18n="contactTitle">Looking for a creative intern?</h2>
+
+          <p data-i18n="contactText">
+            I am currently an Information Technology student seeking an
+            internship opportunity in web development, design, and digital
+            media.
+          </p>
+
+          <a
+            class="button button--primary"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=adisak.tyght@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer">
+            adisak.tyght@gmail.com
+          </a>
+
+          <div class="contact-socials">
+            <a
+              class="contact-social"
+              href="https://www.instagram.com/tttyghtt?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram">
+              <span class="contact-social__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1"></circle>
+                </svg>
+              </span>
+              <span class="contact-social__label">Instagram</span>
+            </a>
+
+            <a
+              class="contact-social"
+              href="https://www.facebook.com/SAZMANERER.1120zADS"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook">
+              <span class="contact-social__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.6 1.6-1.6H17V4.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.4V11H7.8v3h2.6v8h3.1z" />
+                </svg>
+              </span>
+              <span class="contact-social__label">Facebook</span>
+            </a>
+
+            <a
+              class="contact-social"
+              href="https://line.me/ti/p/~nava742be"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LINE">
+              <span class="contact-social__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.2 10.8c0-4.5-4.5-8.1-10-8.1s-10 3.6-10 8.1c0 4 3.5 7.3 8.2 7.9.3.1.8.2.9.5.1.3.1.8 0 1.1l-.1.7c0 .2-.2.9.8.5s5.2-3.1 7.1-5.2c1.3-1.4 3.1-3.6 3.1-5.5zM7 13.8H5V8.2h1v4.7h1zm2.1 0h-1V8.2h1zm4.8 0h-1l-2.3-3v3h-1V8.2h1l2.3 3v-3h1zm4.1-4.7h-2.7v1.2h2.7v1h-2.7v1.5H18v1H14.3V8.2H18z" />
+                </svg>
+              </span>
+              <span class="contact-social__label">LINE</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/i18n.js"></script>
+  </body>
+</html>
