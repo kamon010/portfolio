@@ -24,3 +24,4 @@ portfolio-rebuild/
 - Replace placeholder gallery visuals with real project or photo images.
 - All section IDs already match the navigation.
 - The mobile menu, smooth scrolling, hover states, preloader, and cursor ring are handled in `assets/js/main.js`.
+# portfolio
